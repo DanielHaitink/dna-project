@@ -35,6 +35,14 @@ body {
   text-shadow: none;
 }
 
+a {
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
 hr {
   display: block;
   height: 1px;
@@ -128,7 +136,7 @@ footer {
 .footer-content .logos {
   display: flex;
   flex-direction: row;
-  justify-content: space-around;
+  justify-content: space-evenly;
   /*flex-grow: 0;*/
   flex-wrap: wrap;
 }
